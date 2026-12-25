@@ -1,74 +1,177 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nova AI | پنل مدیریت</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b16">
+<title>موعود دانا | NOVA AI</title>
 <style>
-:root{--bg:#071b17;--panel:#0d2922;--panel2:#12382e;--gold:#e5c46b;--muted:#a9c2b8;--line:#245044;--green:#43c59e}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#174436 0,transparent 35%),var(--bg);color:#eff8f3;font-family:Tahoma,Arial,sans-serif}
-header{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#071b17ed;backdrop-filter:blur(12px);z-index:5}
-.brand{display:flex;gap:12px;align-items:center}.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#e9cf7c,#94702a);display:grid;place-items:center;color:#10271f;font-weight:900;font-size:23px;box-shadow:0 5px 25px #d8b65335}
-.brand h1{font-size:18px;margin:0}.brand small{color:var(--muted)}
-.status{font-size:12px;color:#8ce4c5;border:1px solid #286c55;background:#103c30;padding:8px 12px;border-radius:30px}
-.wrap{max-width:1120px;margin:auto;padding:24px 18px}.welcome{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:22px}.welcome h2{margin:0 0 7px;font-size:23px}.muted{color:var(--muted);font-size:13px;line-height:1.8}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.card{background:linear-gradient(145deg,#103329,#0b241e);border:1px solid var(--line);border-radius:17px;padding:17px;min-width:0}.metric{font-size:25px;font-weight:bold;color:var(--gold);margin:13px 0 5px}.label{font-size:13px;color:var(--muted)}
-.section{margin-top:22px}.section h3{font-size:16px;margin:0 0 12px}.two{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
-.row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #1e453a}.row:last-child{border:0}.row strong{font-size:13px}.row small{display:block;color:var(--muted);font-size:11px;margin-top:5px}
-button{border:0;border-radius:10px;padding:10px 14px;background:var(--gold);color:#14271f;font-weight:bold;cursor:pointer;font-family:inherit}
-button.secondary{background:#1b493b;color:#e9f4ed;border:1px solid #326b56}button.danger{background:#542c2a;color:#ffd9d4;border:1px solid #8a4840}
-.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.pill{font-size:11px;padding:5px 9px;border-radius:20px;background:#123f32;color:#9be2c5}.log{font-size:12px;color:#c6d9d0;padding:10px 0;border-bottom:1px solid #1e453a}
-footer{text-align:center;color:#719487;font-size:11px;padding:25px}
-@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.welcome{align-items:start;flex-direction:column}header{padding:14px}.wrap{padding:18px 13px}}
+*{box-sizing:border-box}
+body{
+ margin:0;background:#071b16;color:#f5f5ee;
+ font-family:Tahoma,Arial,sans-serif;
+}
+header{
+ padding:18px 6%;display:flex;justify-content:space-between;
+ align-items:center;border-bottom:1px solid #244c3c;
+ background:#0b211a;position:sticky;top:0;z-index:5;
+}
+.logo{font-size:21px;font-weight:bold;color:#e3c36c}
+.logo span{color:#fff}
+.menu a{color:#ddd;text-decoration:none;margin:0 10px;font-size:13px}
+.menu a:hover{color:#e3c36c}
+.hero{
+ padding:75px 8% 55px;text-align:center;
+ background:radial-gradient(ellipse at top,#174c37,#071b16 70%);
+}
+.tag{
+ display:inline-block;padding:8px 17px;border:1px solid #b99b50;
+ border-radius:30px;color:#e3c36c;font-size:12px;
+}
+h1{font-size:42px;margin:25px 0 12px}
+h1 span{color:#e3c36c}
+.hero p{color:#bdc9c0;line-height:2;font-size:15px}
+.btn{
+ display:inline-block;padding:13px 25px;border-radius:12px;
+ background:#d9b85f;color:#10231a;text-decoration:none;
+ font-weight:bold;margin:15px 5px;border:0;cursor:pointer;
+}
+.btn.secondary{background:transparent;color:#e3c36c;border:1px solid #b99b50}
+.container{max-width:1100px;margin:auto;padding:45px 20px}
+.section-title{text-align:center;color:#e3c36c;font-size:25px}
+.cards{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:17px;margin-top:30px
+}
+.card{
+ background:#10271e;border:1px solid #28513d;
+ border-radius:17px;padding:24px;min-height:145px;
+ transition:.2s
+}
+.card:hover{transform:translateY(-4px);border-color:#d9b85f}
+.card .icon{font-size:28px}
+.card h3{color:#e3c36c;margin-bottom:10px}
+.card p{font-size:13px;color:#bdc9c0;line-height:1.9}
+.ai-box{
+ margin:35px auto;background:#10271e;border:1px solid #b99b50;
+ border-radius:20px;padding:25px;max-width:750px;
+}
+.ai-box h2{color:#e3c36c}
+.chat{
+ height:190px;overflow:auto;background:#081b15;
+ padding:15px;border-radius:12px;color:#ddd;font-size:14px;
+ line-height:2;margin:15px 0
+}
+.input-row{display:flex;gap:8px}
+input{
+ flex:1;min-width:0;background:#071b16;border:1px solid #315943;
+ color:white;padding:13px;border-radius:10px;outline:none;
+}
+button{font-family:inherit}
+#send{background:#d9b85f;border:0;border-radius:10px;padding:0 20px;cursor:pointer}
+footer{text-align:center;padding:30px;color:#8da397;border-top:1px solid #244c3c;font-size:12px}
+@media(max-width:600px){
+ h1{font-size:30px}
+ .menu a{margin:0 4px;font-size:11px}
+ header{padding:15px 4%}
+ .hero{padding:55px 5%}
+ .input-row{flex-wrap:wrap}
+ #send{padding:12px;width:100%}
+}
 </style>
 </head>
 <body>
+
 <header>
- <div class="brand"><div class="logo">N</div><div><h1>NOVA AI</h1><small>پنل مدیریت دستیار هوشمند</small></div></div>
- <div class="status" id="status">● سرور محلی فعال</div>
+ <div class="logo">موعود دانا <span>| NOVA AI</span></div>
+ <nav class="menu">
+  <a href="#home">خانه</a>
+  <a href="#services">امکانات</a>
+  <a href="#ai">هوش مصنوعی</a>
+ </nav>
 </header>
-<main class="wrap">
- <div class="welcome"><div><h2>داشبورد مدیریت</h2><div class="muted">به مرکز کنترل Nova AI خوش آمدید.</div></div><span class="pill">نسخه نمایشی 1.0</span></div>
- <section class="grid">
-  <div class="card"><div class="label">وضعیت هسته</div><div class="metric" id="core">آماده</div><div class="label">در انتظار فرمان</div></div>
-  <div class="card"><div class="label">اتصال هوش مصنوعی</div><div class="metric">تنظیم‌نشده</div><div class="label">نیازمند API امن</div></div>
-  <div class="card"><div class="label">اتصال روبیکا</div><div class="metric">آفلاین</div><div class="label">اتصال رسمی هنوز اضافه نشده</div></div>
-  <div class="card"><div class="label">رویدادهای امروز</div><div class="metric" id="count">۰</div><div class="label">ثبت‌شده در این نشست</div></div>
- </section>
- <section class="section two">
+
+<section class="hero" id="home">
+ <span class="tag">نسل جدید آموزش هوشمند</span>
+ <h1>به دنیای <span>موعود دانا</span> خوش آمدید</h1>
+ <p>یادگیری، هوشمندی و مدیریت آموزش در یک پلتفرم مدرن</p>
+ <a href="#ai" class="btn">ورود به NOVA AI</a>
+ <a href="#services" class="btn secondary">مشاهده امکانات</a>
+</section>
+
+<main class="container" id="services">
+ <h2 class="section-title">امکانات موعود دانا</h2>
+ <div class="cards">
   <div class="card">
-   <h3>کنترل دستیار</h3>
-   <div class="row"><div><strong>هسته Nova AI</strong><small>روشن یا متوقف کردن رابط نمایشی</small></div><span class="pill" id="coreTag">آماده</span></div>
-   <div class="actions"><button id="start">راه‌اندازی</button><button class="danger" id="stop">توقف</button><button class="secondary" id="test">ثبت رویداد آزمایشی</button></div>
-   <div class="muted" style="margin-top:12px">این کنترل‌ها وضعیت نمونه را تغییر می‌دهند و به‌تنهایی به روبیکا یا ChatGPT متصل نیستند.</div>
+   <div class="icon">🤖</div>
+   <h3>دستیار NOVA AI</h3>
+   <p>محیط اختصاصی برای پرسش و پاسخ هوشمند.</p>
   </div>
   <div class="card">
-   <h3>ماژول‌ها</h3>
-   <div class="row"><div><strong>تشخیص گفتار فارسی</strong><small>در انتظار اتصال موتور صوتی</small></div><span class="pill">آماده‌سازی</span></div>
-   <div class="row"><div><strong>مدیریت فایل صوتی</strong><small>پخش محلی با اقدام کاربر</small></div><span class="pill">نمایشی</span></div>
-   <div class="row"><div><strong>مدیریت نظرسنجی</strong><small>اتصال از طریق API مجاز</small></div><span class="pill">آماده‌سازی</span></div>
-  </div>
- </section>
- <section class="section two">
-  <div class="card">
-   <h3>گزارش فعالیت‌ها</h3><div id="logs"><div class="log">پنل بارگذاری شد.</div></div>
+   <div class="icon">📚</div>
+   <h3>دستیار آموزشی</h3>
+   <p>کمک به یادگیری، خلاصه‌سازی و مرور درس‌ها.</p>
   </div>
   <div class="card">
-   <h3>تنظیمات اتصال</h3>
-   <div class="row"><div><strong>OpenAI API</strong><small>کلید API را داخل HTML قرار ندهید.</small></div><span class="pill">تنظیم‌نشده</span></div>
-   <div class="row"><div><strong>Rubika API</strong><small>نیازمند توکن و مستندات رسمی</small></div><span class="pill">تنظیم‌نشده</span></div>
-   <div class="muted">اطلاعات محرمانه باید فقط سمت سرور نگهداری شوند.</div>
+   <div class="icon">🎙️</div>
+   <h3>دستیار کلاس</h3>
+   <p>تبدیل گفتار به متن و ثبت نکات کلاس با اجازه کاربر.</p>
   </div>
- </section>
+  <div class="card">
+   <div class="icon">📝</div>
+   <h3>یادداشت‌ها</h3>
+   <p>ثبت و نگهداری یادداشت‌ها و مطالب مهم.</p>
+  </div>
+  <div class="card">
+   <div class="icon">🧠</div>
+   <h3>آزمون‌ساز</h3>
+   <p>ساخت آزمون تمرینی برای تقویت یادگیری.</p>
+  </div>
+  <div class="card">
+   <div class="icon">⚙️</div>
+   <h3>پنل مدیریت</h3>
+   <p>محیط مدیریت و تنظیمات سامانه.</p>
+  </div>
+ </div>
 </main>
-<footer>Nova AI • Intelligent Voice Assistant • Local Demo</footer>
+
+<section class="container" id="ai">
+ <div class="ai-box">
+  <h2>🤖 گفت‌وگو با NOVA AI</h2>
+  <p>سؤالت رو بنویس تا در نسخه‌های بعدی به هوش مصنوعی واقعی متصل بشه.</p>
+  <div class="chat" id="chat">
+   <div>🌟 سلام! من NOVA AI هستم. خوش اومدی!</div>
+  </div>
+  <div class="input-row">
+   <input id="question" placeholder="سؤالت رو اینجا بنویس...">
+   <button id="send" onclick="sendMessage()">ارسال</button>
+  </div>
+ </div>
+</section>
+
+<footer>
+ © 2026 Mouood Dana | NOVA AI — تمامی حقوق محفوظ است
+</footer>
+
 <script>
-let running=false,events=0;
-const fa=n=>String(n).replace(/\d/g,d=>"۰۱۲۳۴۵۶۷۸۹"[d]);
-function log(msg){const el=document.createElement('div');el.className='log';el.textContent=new Date().toLocaleTimeString('fa-IR')+' — '+msg;document.getElementById('logs').prepend(el);events++;document.getElementById('count').textContent=fa(events)}
-function render(){document.getElementById('core').textContent=running?'فعال':'متوقف';document.getElementById('coreTag').textContent=running?'فعال':'متوقف';document.getElementById('status').textContent=running?'● هسته نمایشی فعال':'● هسته متوقف'}
-document.getElementById('start').onclick=()=>{running=true;render();log('هسته نمایشی راه‌اندازی شد.')};
-document.getElementById('stop').onclick=()=>{running=false;render();log('هسته نمایشی متوقف شد.')};
-document.getElementById('test').onclick=()=>log('رویداد آزمایشی توسط کاربر ثبت شد.');
+function sendMessage(){
+ const input=document.getElementById("question");
+ const chat=document.getElementById("chat");
+ const value=input.value.trim();
+ if(!value)return;
+ const user=document.createElement("div");
+ user.textContent="👤 شما: "+value;
+ chat.appendChild(user);
+ const answer=document.createElement("div");
+ answer.textContent="🤖 NOVA AI: پیام شما ثبت شد. اتصال هوش مصنوعی در مرحله بعد فعال می‌شود.";
+ chat.appendChild(answer);
+ input.value="";
+ chat.scrollTop=chat.scrollHeight;
+}
+document.getElementById("question").addEventListener("keydown",e=>{
+ if(e.key==="Enter")sendMessage();
+});
 </script>
-</body></html>
+
+</body>
+</html>
