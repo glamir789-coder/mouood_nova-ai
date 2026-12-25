@@ -1,46 +1,227 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071b16">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#063b2d">
 <title>موعود دانا | NOVA AI</title>
 <style>
-:root{--bg:#071b16;--panel:#0d2820;--panel2:#12362b;--gold:#d8b45a;--gold2:#f0d98c;--text:#f5f4ed;--muted:#a9b9ae;--line:#24483a;--green:#42b883;--danger:#ff8c8c}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#174432 0,transparent 30%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}button,input,textarea,select{font:inherit}button{cursor:pointer}.splash{position:fixed;inset:0;z-index:99;background:radial-gradient(circle,#123c2d,#06150f 70%);display:grid;place-items:center;transition:opacity .55s,visibility .55s}.splash.hide{opacity:0;visibility:hidden}.splash-inner{text-align:center;animation:rise .8s ease}.logo{width:88px;height:88px;border:1px solid #d8b45a;border-radius:28px;display:grid;place-items:center;margin:auto;background:linear-gradient(145deg,#174a36,#09251b);box-shadow:0 0 55px #d8b45a35}.logo svg{width:58px;height:58px}.splash h1{color:var(--gold2);letter-spacing:2px;margin:18px 0 4px}.splash p{color:var(--muted);font-size:12px;letter-spacing:3px}.loader{height:3px;width:150px;background:#284638;margin:22px auto;overflow:hidden;border-radius:9px}.loader:after{content:'';display:block;width:45%;height:100%;background:var(--gold);animation:load 1.2s infinite}@keyframes load{from{transform:translateX(220%)}to{transform:translateX(-250%)}}@keyframes rise{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
-header{position:sticky;top:0;z-index:10;background:#071b16eF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:12px max(16px,calc((100vw - 1180px)/2));gap:12px}.brand{display:flex;align-items:center;gap:10px;font-weight:bold}.brand-mark{width:39px;height:39px;border:1px solid var(--gold);border-radius:13px;display:grid;place-items:center;color:var(--gold2);font-weight:bold}.brand small{display:block;color:var(--muted);font-size:10px;font-weight:normal;letter-spacing:1px;margin-top:3px}.header-actions{display:flex;gap:8px}.pill{border:1px solid var(--line);background:#102a21;color:var(--text);padding:9px 13px;border-radius:12px}.pill.gold{background:linear-gradient(135deg,#e4c875,#b98d34);color:#142218;border:0;font-weight:bold}.wrap{max-width:1180px;margin:auto;padding:28px 18px 70px}.hero{border:1px solid #42634d;background:linear-gradient(120deg,#153b2d,#0c261d 60%,#183b2c);border-radius:25px;padding:clamp(22px,5vw,48px);position:relative;overflow:hidden}.hero:after{content:'✦';position:absolute;left:5%;top:5%;font-size:130px;color:#d8b45a12}.eyebrow{color:var(--gold2);font-size:12px;letter-spacing:2px}.hero h2{font-size:clamp(28px,5vw,48px);line-height:1.45;margin:12px 0}.hero p{color:#c1d0c5;line-height:2;max-width:660px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:30px 0 15px}.section-head h3{margin:0;font-size:21px}.muted{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.tile{background:linear-gradient(145deg,#102d23,#0b211a);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:right;color:var(--text);min-height:165px;transition:.2s}.tile:hover{transform:translateY(-3px);border-color:#b9974f}.tile .ico{font-size:25px}.tile h4{margin:13px 0 7px}.tile p{color:var(--muted);font-size:12px;line-height:1.8;margin:0 0 12px}.tile span{color:var(--gold2);font-size:12px}.grades{display:flex;gap:8px;flex-wrap:wrap}.grade{border:1px solid var(--line);background:#0d281f;color:var(--text);padding:11px 18px;border-radius:12px}.grade.active{border-color:var(--gold);color:var(--gold2);background:#46391a55}.mission{margin-top:24px;padding:20px;border:1px solid #6b5930;background:linear-gradient(110deg,#3b321a55,#10271e);border-radius:18px;display:flex;justify-content:space-between;align-items:center;gap:15px}.view{display:none}.view.active{display:block;animation:rise .25s ease}.panel{background:#0d2820;border:1px solid var(--line);border-radius:19px;padding:20px;margin-top:18px}.panel h3{margin-top:0}.field{width:100%;background:#071b16;color:var(--text);border:1px solid #315544;border-radius:12px;padding:13px;outline:none}.field:focus{border-color:var(--gold)}textarea.field{min-height:150px;resize:vertical;line-height:1.9}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.formgrid label{display:grid;gap:7px;color:var(--muted);font-size:12px}.btn{border:0;border-radius:12px;padding:12px 18px;background:linear-gradient(135deg,#e4c875,#b98d34);color:#142218;font-weight:bold}.btn.secondary{background:#183c2d;border:1px solid #42644e;color:var(--text)}.btn:disabled{opacity:.55;cursor:wait}.output{white-space:pre-wrap;line-height:2;color:#e8eee8;margin-top:14px}.status{font-size:12px;color:var(--muted);margin-top:10px;min-height:20px}.chatlog{height:330px;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:8px}.bubble{max-width:88%;padding:12px 14px;border-radius:14px;line-height:1.9;white-space:pre-wrap}.bubble.user{align-self:flex-start;background:#1a4935}.bubble.ai{align-self:flex-end;background:#172d24;border:1px solid var(--line)}.options{display:grid;gap:8px;margin-top:10px}.option{padding:11px;text-align:right;background:#102b21;border:1px solid var(--line);color:var(--text);border-radius:10px}.option.selected{border-color:var(--gold);background:#44371966}.option.correct{border-color:#42b883}.option.wrong{border-color:#d76b6b}.qcard{padding:16px;border:1px solid var(--line);border-radius:15px;margin:12px 0;background:#0a2119}.source{font-size:12px;color:var(--gold2);word-break:break-word}.source a{color:var(--gold2)}.note-list{display:grid;gap:8px}.note{padding:12px;background:#0a2119;border:1px solid var(--line);border-radius:10px;display:flex;justify-content:space-between;gap:10px}.hidden{display:none!important}footer{text-align:center;color:#71877a;font-size:11px;padding:25px}.back{margin-bottom:12px}.toast{position:fixed;bottom:18px;left:18px;background:#173d2d;border:1px solid var(--gold);padding:12px 16px;border-radius:12px;z-index:50;display:none}.toast.show{display:block}
-@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){header{padding:10px 12px}.header-actions .pill:first-child{display:none}.wrap{padding:17px 12px 45px}.grid{grid-template-columns:1fr 1fr;gap:9px}.tile{padding:13px;min-height:170px}.tile p{font-size:11px}.formgrid{grid-template-columns:1fr}.mission{align-items:flex-start;flex-direction:column}.hero{border-radius:18px}.hero h2{font-size:29px}}
+*{box-sizing:border-box}
+body{
+ margin:0;background:#061b16;color:#fff;
+ font-family:Tahoma,Arial,sans-serif;
+}
+button{font-family:inherit;cursor:pointer}
+#intro{
+ min-height:100vh;display:flex;align-items:center;
+ justify-content:center;text-align:center;padding:25px;
+ background:radial-gradient(circle at top,#146b4c,#063b2d 55%,#031a14);
+}
+.logo{
+ width:105px;height:105px;border:2px solid #d8b65c;
+ border-radius:30px;margin:auto auto 22px;
+ display:grid;place-items:center;
+ background:#0a523b;
+ box-shadow:0 0 35px #d8b65c33;
+ font-size:43px;color:#f4d47d;font-weight:bold;
+}
+.gold{color:#e8c66d}
+.intro-card{max-width:600px}
+h1{font-size:35px;margin:12px}
+.subtitle{letter-spacing:3px;color:#d9c17d}
+.description{line-height:2;color:#d1e3d9}
+.btn{
+ border:0;border-radius:13px;padding:15px 25px;
+ background:linear-gradient(120deg,#e8c66d,#b88b36);
+ color:#10251b;font-weight:bold;font-size:15px;
+ margin:8px;
+}
+.btn-outline{
+ background:transparent;border:1px solid #d8b65c;
+ color:#f1d98d;
+}
+#app{display:none;min-height:100vh}
+header{
+ padding:17px 22px;background:#083d2e;
+ border-bottom:1px solid #b8954b;
+ display:flex;align-items:center;justify-content:space-between;
+}
+.brand{font-weight:bold;color:#f0d17d}
+main{max-width:1000px;margin:auto;padding:25px}
+.welcome{
+ padding:25px;border-radius:20px;
+ background:linear-gradient(120deg,#0c6245,#073526);
+ border:1px solid #a98a45;
+ margin-bottom:25px;
+}
+.grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:15px;
+}
+.card{
+ background:#0b2b22;border:1px solid #245b43;
+ border-radius:17px;padding:20px;
+}
+.card h3{color:#e9ca79}
+.card p{color:#b9d0c5;line-height:1.8;font-size:14px}
+.page{display:none}
+.page.active{display:block}
+input,textarea{
+ width:100%;padding:14px;border-radius:12px;
+ border:1px solid #537b64;background:#071d16;
+ color:white;font-family:inherit;margin:8px 0;
+}
+#answer{white-space:pre-wrap;line-height:2}
+footer{text-align:center;padding:30px;color:#8ca99a}
 </style>
 </head>
 <body>
-<div class="splash" id="splash"><div class="splash-inner"><div class="logo"><svg viewBox="0 0 100 100" fill="none"><path d="M50 10 82 28v44L50 90 18 72V28L50 10Z" stroke="#e6c66e" stroke-width="3"/><path d="M31 65V36l38 29V36" stroke="#f3df9e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 17v12M50 71v12" stroke="#d8b45a" stroke-width="3"/></svg></div><h1>موعود دانا</h1><p>NOVA AI · LEARN SMARTER</p><div class="loader"></div></div></div>
-<header><div class="brand"><div class="brand-mark">N</div><div>موعود دانا<small>NOVA AI PRO</small></div></div><div class="header-actions"><button class="pill" data-view="settings">⚙ تنظیمات</button><button class="pill gold" data-view="chat">شروع یادگیری</button></div></header>
-<main class="wrap">
-<section id="home" class="view active"><div class="hero"><div class="eyebrow">✦ یک تجربه تازه برای یادگیری ✦</div><h2>یادگیری هوشمند،<br><span style="color:var(--gold2)">آینده روشن‌تر</span></h2><p>از آموزش و خلاصه‌سازی تا آزمون و تحلیل پیشرفت؛ ابزارهای یادگیری در یک فضای یکپارچه و فارسی.</p><div class="actions"><button class="btn" data-view="chat">شروع گفت‌وگو با NOVA ←</button><button class="btn secondary" data-view="quiz">ساخت آزمون</button></div></div>
-<div class="section-head"><div><h3>فضای یادگیری تو</h3><div class="muted">هر ابزار، برای یک قدم جلوتر رفتن</div></div><span class="eyebrow">NOVA LEARNING HUB</span></div>
-<div class="grid"><button class="tile" data-view="chat"><div class="ico">🤖</div><h4>دستیار NOVA</h4><p>پرسش و پاسخ درسی، توضیح مفاهیم و راهنمایی مرحله‌ای.</p><span>ورود به دستیار ←</span></button><button class="tile" data-view="quiz"><div class="ico">🧠</div><h4>آزمون‌ساز هوشمند</h4><p>آزمون چهارگزینه‌ای با منبع، پاسخ تشریحی و نمره.</p><span>ساخت آزمون ←</span></button><button class="tile" data-view="summary"><div class="ico">📚</div><h4>خلاصه‌ساز درس</h4><p>استخراج تیترها، تعریف‌ها، نکات و پرسش‌های مرور.</p><span>خلاصه‌سازی ←</span></button><button class="tile" data-view="search"><div class="ico">🔎</div><h4>مرکز منابع</h4><p>جست‌وجوی عمومی در منابع آموزشی و مشاهده لینک‌ها.</p><span>جست‌وجوی منابع ←</span></button><button class="tile" data-view="voice"><div class="ico">🎙️</div><h4>یادداشت صوتی کلاس</h4><p>تبدیل گفتار فارسی به متن با اجازه میکروفون.</p><span>شروع یادداشت صوتی ←</span></button><button class="tile" data-view="notes"><div class="ico">📝</div><h4>دفتر یادداشت</h4><p>ثبت نکته‌ها و نگهداری آن‌ها روی همین مرورگر.</p><span>بازکردن دفتر ←</span></button><button class="tile" data-view="report"><div class="ico">📈</div><h4>گزارش آزمون</h4><p>مشاهده نتیجه آزمون‌هایی که در این مرورگر ذخیره شده‌اند.</p><span>مشاهده گزارش ←</span></button><button class="tile" data-view="settings"><div class="ico">🛠️</div><h4>تنظیمات سامانه</h4><p>وضعیت اتصال، راهنمای استفاده و وضعیت هوش مصنوعی.</p><span>تنظیمات ←</span></button></div>
-<div class="section-head"><div><h3>دسترسی سریع به پایه‌ها</h3><div class="muted">پایه را انتخاب کن تا در ابزارها استفاده شود.</div></div></div><div class="grades" id="grades"><button class="grade" data-grade="هفتم">هفتم</button><button class="grade" data-grade="هشتم">هشتم</button><button class="grade active" data-grade="نهم">نهم</button><button class="grade" data-grade="دهم">دهم</button><button class="grade" data-grade="یازدهم">یازدهم</button><button class="grade" data-grade="دوازدهم">دوازدهم</button></div>
-<div class="mission"><div><b>✦ مأموریت پیشنهادی امروز</b><div class="muted" style="margin-top:7px">یک مبحث را انتخاب کن، ۵ سؤال تمرین کن و پاسخ‌هایت را بررسی کن.</div></div><button class="btn" data-view="quiz">شروع تمرین روزانه</button></div></section>
-<section id="chat" class="view"><button class="pill back" data-view="home">← بازگشت</button><div class="panel"><h3>🤖 دستیار هوشمند NOVA</h3><div class="muted">سؤالت را درباره درس یا هر موضوع آموزشی بپرس.</div><div class="chatlog" id="chatlog"><div class="bubble ai">سلام! من NOVA هستم. چه مبحثی را با هم یاد بگیریم؟</div></div><div style="display:flex;gap:8px;margin-top:10px"><input class="field" id="chatInput" placeholder="سؤالت را بنویس…"><button class="btn" id="sendChat">ارسال</button></div><div class="status" id="chatStatus"></div></div></section>
-<section id="summary" class="view"><button class="pill back" data-view="home">← بازگشت</button><div class="panel"><h3>📚 خلاصه‌ساز هوشمند</h3><div class="formgrid"><label>پایه<select class="field" id="sumGrade"><option>نهم</option><option>هفتم</option><option>هشتم</option><option>دهم</option><option>یازدهم</option><option>دوازدهم</option></select></label><label>سطح خلاصه<select class="field" id="sumLevel"><option value="کامل">کامل و امتحانی</option><option value="متوسط">متوسط</option><option value="کوتاه">کوتاه</option></select></label></div><label style="display:grid;gap:8px;margin-top:12px;color:var(--muted);font-size:12px">متن درس<textarea class="field" id="summaryText" placeholder="متن درس را اینجا وارد کن…"></textarea></label><button class="btn" id="runSummary" style="margin-top:12px">تهیه خلاصه</button><div class="status" id="summaryStatus"></div><div class="output" id="summaryOutput"></div></div></section>
-<section id="quiz" class="view"><button class="pill back" data-view="home">← بازگشت</button><div class="panel"><h3>🧠 آزمون‌ساز هوشمند</h3><div class="formgrid"><label>پایه<select class="field" id="quizGrade"><option>نهم</option><option>هفتم</option><option>هشتم</option><option>دهم</option><option>یازدهم</option><option>دوازدهم</option></select></label><label>درس<input class="field" id="quizSubject" placeholder="مثلاً علوم"></label><label>فصل یا مبحث<input class="field" id="quizTopic" placeholder="مثلاً فصل پنجم"></label><label>تعداد سؤال<select class="field" id="quizCount"><option>5</option><option>10</option><option>15</option><option>20</option></select></label></div><button class="btn" id="runQuiz" style="margin-top:14px">جست‌وجو و ساخت آزمون</button><div class="status" id="quizStatus"></div><div id="quizResults"></div></div></section>
-<section id="search" class="view"><button class="pill back" data-view="home">← بازگشت</button><div class="panel"><h3>🔎 مرکز جست‌وجوی منابع</h3><div class="muted">نتایج عمومی وب را پیدا می‌کند؛ دسترسی اختصاصی به بانک سؤال سایت‌ها تضمین‌شده نیست.</div><div style="display:flex;gap:8px;margin-top:14px"><input class="field" id="searchQuery" placeholder="مثلاً نمونه سؤال علوم نهم فصل ۵"><button class="btn" id="runSearch">جست‌وجو</button></div><div class="status" id="searchStatus"></div><div id="searchResults"></div></div></section>
-<section id="notes" class="view"><button class="pill back" data-view="home">← بازگشت</button><div class="panel"><h3>📝 دفتر یادداشت</h3><textarea class="field" id="noteText" placeholder="نکته‌هایت را بنویس…"></textarea><button class="btn" id="saveNote" style="margin-top:10px">ذخیره یادداشت</button><div class="note-list" id="noteList" style="margin-top:15px"></div></div></section>
-<section id="voice" class="view"><button class="pill back" data-view="home">← بازگشت</button><div class="panel"><h3>🎙️ یادداشت صوتی کلاس</h3><p class="muted">برای تبدیل گفتار به متن، مرورگر باید از تشخیص گفتار پشتیبانی کند و اجازه میکروفون بدهی.</p><button class="btn" id="startVoice">شروع ضبط گفتار</button> <button class="btn secondary" id="stopVoice">توقف</button><textarea class="field" id="voiceText" style="margin-top:14px" placeholder="متن تشخیص‌داده‌شده اینجا نمایش داده می‌شود…"></textarea><div class="status" id="voiceStatus"></div></div></section>
-<section id="report" class="view"><button class="pill back" data-view="home">← بازگشت</button><div class="panel"><h3>📈 گزارش آزمون‌ها</h3><div id="reportList" class="muted">هنوز آزمونی ثبت نشده است.</div></div></section>
-<section id="settings" class="view"><button class="pill back" data-view="home">← بازگشت</button><div class="panel"><h3>⚙ تنظیمات و وضعیت سامانه</h3><p id="healthStatus" class="muted">در حال بررسی اتصال…</p><button class="btn secondary" id="checkHealth">بررسی دوباره اتصال</button><p class="muted" style="line-height:2;margin-top:18px">برای فعال‌شدن چت، خلاصه‌ساز و آزمون‌ساز، باید کلید API هوش مصنوعی در متغیر محیطی سرور Render تنظیم شده باشد. کلید را داخل کد یا مرورگر قرار نده.</p></div></section>
-<footer>موعود دانا | NOVA AI PRO · یادگیری هوشمند با مسئولیت‌پذیری و ذکر منبع</footer>
-</main><div class="toast" id="toast"></div>
+
+<section id="intro">
+ <div class="intro-card">
+  <div class="logo">N</div>
+  <div class="subtitle">NOVA AI · LEARN SMARTER</div>
+  <h1>موعود دانا</h1>
+  <h2 class="gold">یادگیری هوشمند، آینده روشن‌تر</h2>
+  <p class="description">
+   یک تجربه تازه برای یادگیری؛
+   از پرسش و پاسخ تا خلاصه‌سازی و آزمون‌سازی،
+   همه در یک فضای فارسی.
+  </p>
+  <button class="btn" onclick="enterApp()">شروع یادگیری ←</button>
+ </div>
+</section>
+
+<section id="app">
+<header>
+ <div class="brand">✦ موعود دانا | NOVA AI</div>
+ <button class="btn btn-outline" onclick="home()">خانه</button>
+</header>
+
+<main>
+<section id="homePage" class="page active">
+ <div class="welcome">
+  <h2>به فضای یادگیری خودت خوش آمدی</h2>
+  <p>هر روز یک قدم به دانش بیشتر نزدیک شو.</p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <h3>🤖 دستیار NOVA</h3>
+   <p>پرسش و پاسخ و توضیح مفاهیم درسی.</p>
+   <button class="btn" onclick="showPage('chatPage')">ورود به دستیار</button>
+  </div>
+  <div class="card">
+   <h3>🧠 آزمون‌ساز</h3>
+   <p>ساخت آزمون چهارگزینه‌ای.</p>
+   <button class="btn" onclick="showPage('quizPage')">ساخت آزمون</button>
+  </div>
+  <div class="card">
+   <h3>📚 خلاصه‌ساز</h3>
+   <p>خلاصه‌سازی مطالب درسی.</p>
+   <button class="btn" onclick="showPage('summaryPage')">خلاصه‌سازی</button>
+  </div>
+  <div class="card">
+   <h3>📝 دفتر یادداشت</h3>
+   <p>یادداشت نکات مهم درسی.</p>
+   <button class="btn" onclick="showPage('notesPage')">دفتر یادداشت</button>
+  </div>
+ </div>
+</section>
+
+<section id="chatPage" class="page">
+ <h2 class="gold">🤖 گفت‌وگو با NOVA</h2>
+ <textarea id="chatInput" rows="4" placeholder="سؤالت را بنویس..."></textarea>
+ <button class="btn" onclick="askAI('chat')">ارسال سؤال</button>
+ <div class="card"><div id="answer">پاسخ دستیار اینجا نمایش داده می‌شود.</div></div>
+</section>
+
+<section id="quizPage" class="page">
+ <h2 class="gold">🧠 آزمون‌ساز هوشمند</h2>
+ <input id="quizInput" placeholder="مثلاً فصل سوم ریاضی نهم">
+ <button class="btn" onclick="askAI('quiz')">ساخت آزمون</button>
+ <div class="card" id="quizAnswer"></div>
+</section>
+
+<section id="summaryPage" class="page">
+ <h2 class="gold">📚 خلاصه‌ساز درس</h2>
+ <textarea id="summaryInput" rows="7" placeholder="متن درس را وارد کن..."></textarea>
+ <button class="btn" onclick="askAI('summary')">خلاصه کن</button>
+ <div class="card" id="summaryAnswer"></div>
+</section>
+
+<section id="notesPage" class="page">
+ <h2 class="gold">📝 دفتر یادداشت</h2>
+ <textarea id="noteInput" rows="6" placeholder="یادداشت خودت را بنویس..."></textarea>
+ <button class="btn" onclick="saveNote()">ذخیره یادداشت</button>
+ <div class="card" id="savedNotes"></div>
+</section>
+</main>
+<footer>موعود دانا | NOVA AI PRO</footer>
+</section>
+
 <script>
-'use strict';
-const $=s=>document.querySelector(s);let currentGrade='نهم',voiceRecognition=null,quizData=[];
-function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2600)}
-function showView(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='notes')renderNotes();if(id==='report')renderReports();if(id==='settings')checkHealth()}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-view]');if(b){e.preventDefault();showView(b.dataset.view)}});
-document.querySelectorAll('[data-grade]').forEach(b=>b.addEventListener('click',()=>{currentGrade=b.dataset.grade;document.querySelectorAll('[data-grade]').forEach(x=>x.classList.toggle('active',x===b));$('#sumGrade').value=currentGrade;$('#quizGrade').value=currentGrade;toast('پایه '+currentGrade+' انتخاب شد')}));
-async function api(path,data){const r=await fetch(path,{method:data?'POST':'GET',headers:data?{'Content-Type':'application/json'}:{},body:data?JSON.stringify(data):undefined});let j;try{j=await r.json()}catch{throw new Error('پاسخ سرور قابل خواندن نیست')}if(!r.ok)throw new Error(j.error||('خطای سرور '+r.status));return j}
-function setBusy(btn,busy,label){btn.disabled=busy;if(busy){btn.dataset.old=btn.textContent;btn.textContent=label||'در حال انجام…'}else btn.textContent=btn.dataset.old||btn.textContent}
-async function sendChat(){const input=$('#chatInput'),q=input.value.trim();if(!q)return;const log=$('#chatlog');log.insertAdjacentHTML('beforeend',`<div class="bubble user"></div>`);log.lastElementChild.textContent=q;input.value='';const status=$('#chatStatus');status.textContent='NOVA در حال فکر کردن است…';try{const r=await api('/api/ai',{mode:'chat',grade:currentGrade,question:q});log.insertAdjacentHTML('beforeend','<div class="bubble ai"></div>');log.lastElementChild.textContent=r.answer||'پاسخی دریافت نشد.';status.textContent='';log.scrollTop=log.scrollHeight}catch(e){status.textContent=e.message;}}$('#sendChat').addEventListener('click',sendChat);$('#chatInput').addEventListener('keydown',e=>{if(e.key==='Enter')sendChat()});
-$('#runSummary').addEventListener('click',async()=>{const text=$('#summaryText').value.trim(),btn=$('#runSummary');if(!text){toast('ابتدا متن درس را وارد کن');return}setBusy(btn,true);$('#summaryStatus').textContent='در حال خلاصه‌سازی…';$('#summaryOutput').textContent='';try{const r=await api('/api/ai',{mode:'summary',text,grade:$('#sumGrade').value,level:$('#sumLevel').value});$('#summaryOutput').textContent=r.answer;$('#summaryStatus').textContent='خلاصه آماده شد.'}catch(e){$('#summaryStatus').textContent=e.message}finally{setBusy(btn,false)}});
-function renderSearch(items,container){container.innerHTML='';if(!items||!items.length){container.textContent='نتیجه‌ای پیدا نشد.';return}items.forEach(x=>{const d=document.createElement('div');d.className='qcard';const a=document.createElement('a');a.href=x.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=x.title||x.url;a.className='source';const p=document.createElement('p');p.className='muted';p.textContent=x.snippet||'';d.append(a,p);container.append(d)})}
-async function doSearch(q){return api('/api/search',{query:q})}
-$('#runSearch').addEventListener('click',async()=>{const q=$('#searchQuery').value.trim();if(!q)return toast('عبارت جست‌وجو را بنویس');$('#searchStatus').textContent='در حال جست‌وجو…';try{const r=await doSearch(q);renderSearch(r.results,$('#searchResults'));$('#searchStatus').textContent=`${(r.results||[]).length} نتیجه پیدا شد.`}catch(e){$('#searchStatus').textContent=e.message}});
-$('#runQuiz').addEventListener('click',async()=>{const subject=$('#quizSubject').value.trim(),topic=$('#quizTopic').value.trim(),btn=$('#runQuiz');if(!subject||!topic)return toast('درس و مبحث را وارد کن');setBusy(btn,true,'در حال جست‌وجو و ساخت آزمون…');$('#quizStatus').textContent='ابتدا منابع عمومی بررسی می‌شوند؛ سپس سؤال‌ها ساخته می‌شوند.';$('#quizResults').innerHTML='';try{const r=await api('/api/ai',{mode:'quiz',grade:$('#quizGrade').value,subject,topic,count:Number($('#quizCount').value)});quizData=r.questions||[];if(!quizData.length)throw new Error('از منابع موجود سؤال کافی ساخته نشد. مبحث را دقیق‌تر بنویس.');renderQuiz(quizData,r.sources||[]);$('#quizStatus').textContent=r.notice||'آزمون آماده است.'}catch(e){$('#quizStatus').textContent=e.message}finally{setBusy(btn,false)}});
-function renderQuiz(questions,sources){const root=$('#quizResults');questions.forEach((q,i)=>{const card=document.createElement('div');card.className='qcard';const title=document.createElement('b');title.textContent=`${i+1}. ${q.question}`;card.append(title);const opts=document.createElement('div');opts.className='options';(q.options||[]).forEa
+const $=id=>document.getElementById(id);
+
+function enterApp(){
+ $('intro').style.display='none';
+ $('app').style.display='block';
+ showPage('homePage');
+}
+function home(){showPage('homePage')}
+function showPage(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ $(id).classList.add('active');
+}
+
+async function askAI(mode){
+ let prompt='';
+ if(mode==='chat') prompt=$('chatInput').value.trim();
+ if(mode==='quiz') prompt=$('quizInput').value.trim();
+ if(mode==='summary') prompt=$('summaryInput').value.trim();
+
+ if(!prompt){alert('لطفاً ابتدا متن یا سؤال را وارد کن.');return}
+
+ let output=mode==='chat'?'answer':mode==='quiz'?'quizAnswer':'summaryAnswer';
+ $(output).textContent='در حال دریافت پاسخ...';
+
+ try{
+  const response=await fetch('/api/ai',{
+   method:'POST',
+   headers:{'Content-Type':'application/json'},
+   body:JSON.stringify({mode,prompt})
+  });
+  const data=await response.json();
+  if(!response.ok) throw new Error(data.error||'خطا در ارتباط با سرور');
+  $(output).textContent=data.answer||data.response||JSON.stringify(data);
+ }catch(e){
+  $(output).textContent='ارتباط برقرار نشد: '+e.message;
+ }
+}
+
+function saveNote(){
+ const value=$('noteInput').value.trim();
+ if(!value)return alert('یادداشتی وارد کن.');
+ let notes=JSON.parse(localStorage.getItem('novaNotes')||'[]');
+ notes.push(value);
+ localStorage.setItem('novaNotes',JSON.stringify(notes));
+ $('noteInput').value='';
+ renderNotes();
+}
+function renderNotes(){
+ let notes=JSON.parse(localStorage.getItem('novaNotes')||'[]');
+ $('savedNotes').innerHTML=notes.map((n,i)=>
+  '<p>'+escapeHTML(n)+'</p>'
+ ).join('');
+}
+function escapeHTML(s){
+ return s.replace(/[&<>"']/g,c=>({
+ '&':'&amp;','<':'&lt;','>':'&gt;',
+ '"':'&quot;',"'":'&#39;'
+ }[c]));
+}
+renderNotes();
+</script>
+</body>
+</html>
