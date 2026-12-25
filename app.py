@@ -8,7 +8,7 @@ from flask import Flask, request, jsonify, send_from_directory
 
 app = Flask(__name__, static_folder="static")
 
-API_KEY = os.environ.get("DEEPSEEK_API_KEY", "")
+API_KEY = os.environ.get("sk-ac7e70c00f0346f6b6a0faebc9dd0fd0", "")
 API_URL = "https://api.deepseek.com/chat/completions"
 MODEL = "deepseek-chat"
 
