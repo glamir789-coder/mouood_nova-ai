@@ -197,4 +197,3 @@ answer_index عددی بین صفر تا سه باشد.
 if __name__ == "__main__":
     print("NOVA AI is running on port", PORT)
     ThreadingHTTPServer(("0.0.0.0", PORT), Server).serve_forever()
-
